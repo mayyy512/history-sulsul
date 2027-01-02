@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#F8FAFD">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="apple-touch-icon-180.png">
+<meta name="apple-mobile-web-app-title" content="역사가 술술 퍼즐">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>역사가 술술 퍼즐</title>
 <style>
   :root{
@@ -125,7 +131,6 @@
   .btn-soft{background:#F5F8FC;color:var(--ink-2);border-color:var(--line);}
   .btn-teal{background:var(--teal-dark);color:#fff;}
   .btn-ghost{background:#F6F9FD;color:var(--ink-2);border-color:var(--line);}
-  .btn-prompt{background:var(--indigo-soft);color:var(--indigo-dark);border-color:#D5D3FF;}
   .span2{grid-column:1 / -1;}
   .btn:disabled,.stamp-big:disabled{opacity:.55;}
 
@@ -172,7 +177,6 @@
   .slot-msg{margin:0;font-size:12px;font-weight:700;line-height:1.45;}
   .slot-msg.err{color:var(--rose-dark);}
   .slot-msg.ok{color:#047857;}
-  .slot-more .btn-prompt{width:100%;height:46px;font-size:13.5px;}
 
   .empty{margin-top:4px;background:#fff;border:1px dashed var(--line);border-radius:18px;padding:30px 16px;text-align:center;color:var(--quiet);}
   .empty strong{display:block;font-size:15px;font-weight:800;color:var(--ink);margin-bottom:4px;}
@@ -568,7 +572,6 @@
   <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 5.5l6.5 6.5L9 18.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
   <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6.5 3.5h7.2l4.8 4.8v11.2a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1v-15a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 3.8v4.6h4.6M8.5 12.5h7M8.5 16h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l1-4.2L16.2 4.6a1.6 1.6 0 0 1 2.3 0l1 1a1.6 1.6 0 0 1 0 2.3L8.2 19 4 20z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1.4 1.4M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1.4-1.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7.2 18.5h9.6a4 4 0 0 0 .6-7.95A5.6 5.6 0 0 0 6.6 9.2a4.6 4.6 0 0 0 .6 9.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
@@ -577,7 +580,7 @@
   <header class="brandbar">
     <div class="brand">
       <h1 class="brand-title">역사가 술술 퍼즐</h1>
-      <p class="brand-sub">EBS 역사가 술술 · 39편 영상 · 74개 주제</p>
+      <p class="brand-sub">EBS 역사가 술술 · 39편 영상 · 74개 주제 ·&nbsp;비공식 팬메이드</p>
     </div>
     <span class="brand-pill" aria-label="도장 진행"><svg class="ic" aria-hidden="true"><use href="#i-check"></use></svg>도장 <span id="brandCount">0 / 74</span></span>
   </header>
@@ -3099,7 +3102,6 @@
       } else {
         h += '<button type="button" class="btn btn-soft span2" data-goto-ep="' + ep + '"><svg class="ic" aria-hidden="true"><use href="#i-link"></use></svg>' + ep + '호 유튜브 링크 저장하러 가기</button>';
       }
-      h += '<a class="btn btn-prompt span2" href="prompt:역사가 술술 ' + ep + '호 워크지 만들어 줘!"><svg class="ic" aria-hidden="true"><use href="#i-pencil"></use></svg>로시에게 ' + ep + '호 워크지 요청하기</a>';
       h += '</div>';
     }
     h += '<div class="sheet-navrow"><button type="button" class="btn btn-ghost" data-goto-list="' + ep + '">📚 학습 리스트에서 ' + ep + '호 보기 →</button></div>';
